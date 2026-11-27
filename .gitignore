@@ -1,0 +1,5 @@
+# generated activations (several GB) -- create them with make_activations.sh
+activations/
+
+__pycache__/
+*.pyc

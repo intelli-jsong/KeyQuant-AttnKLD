@@ -1,0 +1,16 @@
+# Tested with Python 3.11 and torch 2.4.1 (CUDA 12.1 build) on an RTX A6000.
+torch==2.4.1
+# make_output_simple.py patches LlamaFlashAttention2 / Qwen2FlashAttention2,
+# which were removed in transformers 4.48 -> keep transformers at 4.46.x
+transformers==4.46.3
+accelerate==1.13.0
+numpy==2.1.1
+tqdm
+pyyaml
+matplotlib
+# needed by the flash-attn installer below (not preinstalled in a fresh venv)
+setuptools
+wheel
+
+# flash-attn (attn_implementation="flash_attention_2") must be installed after torch:
+#   pip install flash-attn==2.7.4.post1 --no-build-isolation
